@@ -1,0 +1,48 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "strata/qwen4-35b-a3b-gsq-rco-iq3_xxs",
+  "provider": {
+    "strata": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Strata (Local Qwen4)",
+      "options": {
+        "baseURL": "http://127.0.0.1:8080/v1",
+        "apiKey": "strata"
+      },
+      "models": {
+        "qwen4-35b-a3b-gsq-rco-iq3_xxs": {
+          "name": "Qwen 4 35B-A3B (GSQ-RCO IQ3_XXS + DFlash2, 64K)",
+          "reasoning": true,
+          "tool_call": true,
+          "limit": {
+            "context": 65536,
+            "output": 16384
+          }
+        },
+        "qwen4-35b-a3b-gsq-rco-iq3_xxs-vision": {
+          "name": "Qwen 4 35B-A3B Vision (GSQ-RCO IQ3_XXS + DFlash2, 64K)",
+          "reasoning": true,
+          "tool_call": true,
+          "attachment": true,
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 65536,
+            "output": 16384
+          }
+        },
+        "qwen4-35b-a3b-gsq-rco-iq3_xxs-abliterated": {
+          "name": "Qwen 4 35B-A3B Abliterated (GSQ-RCO IQ3_XXS + DFlash2, 64K)",
+          "reasoning": true,
+          "tool_call": true,
+          "limit": {
+            "context": 65536,
+            "output": 16384
+          }
+        }
+      }
+    }
+  }
+}

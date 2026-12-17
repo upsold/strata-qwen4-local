@@ -1,0 +1,6 @@
+[wsl2]
+# Reserve enough RAM for Qwen4-35B-A3B PLE / spilled experts + KV cache on a 32 GB host
+# (WSL2 defaults to 50% = 16 GB, which is too small for 35B MoE models)
+memory=24GB
+processors=16
+swap=8GB
